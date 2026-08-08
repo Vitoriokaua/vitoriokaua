@@ -24,7 +24,6 @@ Sou **Vitório Kauã**, estudante de **Ciência da Computação**, interessado e
 
 Tenho explorado principalmente **desenvolvimento Full Stack, bancos de dados, computação em nuvem, serviços AWS e inteligência artificial**.
 
-Gosto de aprender através da prática, transformar ideias em projetos e entender como cada parte de uma aplicação funciona — desde o desenvolvimento até o banco de dados e a infraestrutura.
 
 <br>
 
